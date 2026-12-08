@@ -9,7 +9,7 @@
 
 [![Сайт](https://img.shields.io/badge/сайт-lowlauncher.ru-6c8cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.lowlauncher.ru/)
 [![Версия](https://img.shields.io/github/v/release/Groyz-soft/low-launcher?style=for-the-badge&label=версия&color=a06cff)](https://github.com/Groyz-soft/low-launcher/releases/latest)
-[![Загрузки](https://img.shields.io/github/downloads/Groyz-soft/low-launcher/total?style=for-the-badge&label=загрузок&color=3fd0ff)](https://github.com/Groyz-soft/low-launcher/releases)
+[![Minecraft](https://img.shields.io/badge/Minecraft-Java%20Edition-62B47A?style=for-the-badge)](https://www.lowlauncher.ru/)
 [![Звёзды](https://img.shields.io/github/stars/Groyz-soft/low-launcher?style=for-the-badge&label=звёзды&color=ffd43b)](https://github.com/Groyz-soft/low-launcher/stargazers)
 
 <a href="https://github.com/Groyz-soft/low-launcher/releases/latest"><img src="https://img.shields.io/badge/⬇_Скачать_для_Windows-2ea043?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать для Windows" height="44" /></a>
