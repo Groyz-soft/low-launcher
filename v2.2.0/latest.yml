@@ -1,0 +1,8 @@
+version: 2.2.0
+files:
+  - url: LOW-Launcher-2.2.0-x64-setup.exe
+    sha512: 02J2kfjlAjWjsMrxQ5zXLKqkoHij2vrk4tGtzeZB44Pvcac97TmHgeBoDXfJOcUbn0XPFJO+tXPKCEwLVMEOXQ==
+    size: 28574182
+path: LOW-Launcher-2.2.0-x64-setup.exe
+sha512: 02J2kfjlAjWjsMrxQ5zXLKqkoHij2vrk4tGtzeZB44Pvcac97TmHgeBoDXfJOcUbn0XPFJO+tXPKCEwLVMEOXQ==
+releaseDate: '2026-12-20T18:14:33.598Z'
