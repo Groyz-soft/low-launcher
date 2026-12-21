@@ -1,11 +1,11 @@
 {
-  "version": "2.2.0",
-  "notes": "LOW Launcher 2.2.0",
-  "pub_date": "2026-12-20T18:14:33.598Z",
+  "version": "2.3.0",
+  "notes": "LOW Launcher 2.3.0",
+  "pub_date": "2026-12-21T19:36:10.029Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/Groyz-soft/low-launcher/updates/v2.2.0/LOW-Launcher-2.2.0-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNUJLVmpVbmdNL3hxeE9qOHM3Rkt0Ui9PV0E2eVE4a2VNS3haV25NL3BYbU50Zk5STG9VZlZTRlhIYlZJRHV4OGplazcyV0NRRkdPaTFrblFCdFcwMWNtVXpOSGt5YlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzkwNDczCWZpbGU6TE9XIExhdW5jaGVyXzIuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjIuMApSWXdLSXBTc2I0NmVwbkJldkRhcEtZSXoyeEZmUHYrVHY0YzE4SmdmVlJ0ZGQyc3ZHT0lSYzFKcmM3eDdhNVNHUTBCcmo3M2I5YW1tc3dxbnV5RTVDZz09Cg=="
+      "url": "https://raw.githubusercontent.com/Groyz-soft/low-launcher/updates/v2.3.0/LOW-Launcher-2.3.0-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNUJLVmpVbmdNL3dtUnFMbXFkbyt4UU96a1NiZ2VmemY2YzdUOEp4V2hhQ09BQ0ZQenYyeE5XSEhobWpiQXJnMlY3WVdyYTVRVlFmWnlHTkFuaC9IZlBEaGZ3d0trL1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODgxNzY5CWZpbGU6TE9XIExhdW5jaGVyXzIuMy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjMuMAp3eE9DMlFRSjBuQmFsTDZmRWJUdGVvcm81TGRZM2V1U0lKV1hkbnV2MC84anlXS21aVXRmMzFwa3h1czRKKzB1UFVUeHFUSDFTN3pLazFHczIya1VBQT09Cg=="
     }
   }
 }
