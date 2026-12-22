@@ -1,0 +1,11 @@
+{
+  "version": "3.0.0",
+  "notes": "LOW Launcher 3.0.0",
+  "pub_date": "2026-12-22T11:15:25.890Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/Groyz-soft/low-launcher/releases/download/v3.0.0/LOW-Launcher-3.0.0-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNUJLVmpVbmdNL3dDLy9CWnJEZHV6UU5pNW5sb1FkMGx0YWNxck4wTmtNbDlyeUswSS9SZXhPSHpPQnpkMEsvSEVmbFdkT2EvaFB1cGdvTUpDcnd0YytGNUhvMUdLT2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM4MTI1CWZpbGU6TE9XIExhdW5jaGVyXzMuMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjAuMApTT0craEZJdzUrZ1NsRWRIbktiL2pDS2VDSVM1MytDWE5uYnJYZ29HVjVTMXBoQTRDaTFqWU1XN1pRUkprM0VqQXUxWTRYUjlCNWpuWm1DY1BtTzBEQT09Cg=="
+    }
+  }
+}

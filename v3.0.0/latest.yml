@@ -1,0 +1,8 @@
+version: 3.0.0
+files:
+  - url: LOW-Launcher-3.0.0-x64-setup.exe
+    sha512: Zsw5Ize052BHTebP18hJVCWzxYP4zPWf8JGg0r8tbt0AjNLfCls+hHdqtkfYIvSvir66RQjOxCngueGInLIFhg==
+    size: 4755208
+path: LOW-Launcher-3.0.0-x64-setup.exe
+sha512: Zsw5Ize052BHTebP18hJVCWzxYP4zPWf8JGg0r8tbt0AjNLfCls+hHdqtkfYIvSvir66RQjOxCngueGInLIFhg==
+releaseDate: '2026-12-22T11:15:25.890Z'
